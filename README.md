@@ -1,3 +1,5 @@
+# ![MC WINNER](https://github.com/zippobss777/mc winner.gif)
+
 # 💫About Me :
 🌱 Uczę się HTML, CSS, JS i C#. <br>
 ⚡ Dotykam trawy
