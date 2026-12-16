@@ -1,3 +1,5 @@
+<img src="mc-winner.gif" alt="MC WINNER GIF" width="50%">
+
 # ![MC WINNER](mc-winner.gif)
 
 # 💫About Me :
