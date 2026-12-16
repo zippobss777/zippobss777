@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="260" valign="top">
-      <img src="https://via.placeholder.com/240x240.png?text=Avatar" width="240" alt="Zdjęcie profilowe" />
+      <img src="./avatar.png" width="240" alt="ZippobssDEV avatar" />
     </td>
     <td valign="top">
       <h2>About Me</h2>
@@ -23,8 +23,8 @@
     <td colspan="2">
       <h3>GitHub Stats</h3>
       <p align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=TWOJ-NICK&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TWOJ-NICK&layout=compact&theme=tokyonight" alt="Top Languages" />
+        <img src="https://github-readme-stats.vercel.app/api?username=zippobss777&show_icons=true&theme=radical" alt="zippobss777 GitHub Stats" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zippobss777&layout=compact&theme=radical" alt="zippobss777 Top Languages" />
       </p>
     </td>
   </tr>
