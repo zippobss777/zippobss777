@@ -25,7 +25,7 @@
       <h3>GitHub Stats</h3>
       <p align="center">
         <img src="https://github-readme-stats.vercel.app/api?username=zippobss777&show_icons=true&theme=radical" height="195" alt="zippobss777 GitHub Stats" />
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zippobss777&layout=compact&theme=radical" height="195" alt="zippobss777 Top Languages" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zippobss777&layout=compact&theme=radical" height="100%" alt="zippobss777 Top Languages" />
       </p>
     </td>
   </tr>
