@@ -1,4 +1,4 @@
-<img src="mc-winner.gif" alt="MC WINNER GIF" width="50%">
+<img src="mc-winner.gif" alt="MC WINNER GIF" width="100%">
 
 # ![MC WINNER](mc-winner.gif)
 
