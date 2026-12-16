@@ -1,6 +1,4 @@
-<img src="mc-winner.gif" alt="MC WINNER GIF" width="100%">
-
-# ![MC WINNER](mc-winner.gif)
+<img src="mc-winner.gif" alt="MC WINNER GIF" width="50%">
 
 # 💫About Me :
 🌱 Uczę się HTML, CSS, JS i C#. <br>
